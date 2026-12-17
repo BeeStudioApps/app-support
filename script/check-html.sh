@@ -7,7 +7,9 @@ for file in \
   numplo/privacy/index.html \
   numplo/support/index.html \
   beat4/privacy/index.html \
-  beat4/support/index.html; do
+  beat4/support/index.html \
+  nummigo/privacy/index.html \
+  nummigo/support/index.html; do
   test -f "$file"
 done
 
@@ -15,7 +17,9 @@ for path in \
   /app-support/numplo/privacy/ \
   /app-support/numplo/support/ \
   /app-support/beat4/privacy/ \
-  /app-support/beat4/support/; do
+  /app-support/beat4/support/ \
+  /app-support/nummigo/privacy/ \
+  /app-support/nummigo/support/; do
   rg -F "$path" . --glob '*.html' --glob '*.md' >/dev/null
 done
 
